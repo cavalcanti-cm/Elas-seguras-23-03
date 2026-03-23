@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registrar denúncia</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f2f2f2;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .form-card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 500px;
+    }
+
+    h2 {
+      color: #c00;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    select, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      background: #c00;
+      color: #fff;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #a00;
+    }
+
+    #protocolo {
+      margin-top: 20px;
+      text-align: center;
+      font-weight: bold;
+      color: green;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-card">
+    <h2>Registrar denúncia</h2>
+    <form onsubmit="gerarProtocolo(event)">
+      <div class="form-group">
+        <label for="tipo">Tipo de denúncia</label>
+        <select id="tipo" required>
+          <option value="">Selecione</option>
+          <option>Assédio</option>
+          <option>Violência</option>
+          <option>Abuso</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="descricao">Descreva o ocorrido</label>
+        <textarea id="descricao" placeholder="Descreva o ocorrido" required></textarea>
+      </div>
+
+      <button type="submit">Enviar denúncia</button>
+    </form>
+    <p id="protocolo"></p>
+  </div>
+  <script src="../js/script.js"></script>
+</body>
+</html>
